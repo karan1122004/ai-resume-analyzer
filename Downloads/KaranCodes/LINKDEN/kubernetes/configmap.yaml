@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: resume-analyzer-config
+data:
+  BACKEND_URL: "http://backend-service:8000"
+  MONGO_DB: "ai_resume_db"
+  API_V1_STR: "/api/v1"
+  PROJECT_NAME: "AI Resume Analyzer"
